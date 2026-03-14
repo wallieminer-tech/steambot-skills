@@ -1,0 +1,15 @@
+{
+  "_README": "Copy devices.example.json to this file and fill in YOUR device IPs",
+  "devices": [
+    {"name": "Your-Device-Here", "type": "nerdminer", "category": "bitcoin"}
+  ],
+  "categories": {
+    "bitcoin": {"coin": "BTC", "icon": "₿"},
+    "kaspa": {"coin": "KAS", "icon": "⚡"},
+    "geodnet": {"coin": "GEOD", "icon": "🌍"},
+    "wingbits": {"coin": "WINGS", "icon": "✈️"},
+    "myst": {"coin": "MYST", "icon": "🔐"},
+    "dpr": {"coin": "DPR", "icon": "🌐"},
+    "wxm": {"coin": "WXM", "icon": "🌤️"}
+  }
+}

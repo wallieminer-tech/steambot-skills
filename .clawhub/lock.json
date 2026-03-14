@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "skills": {
+    "youtube-shorts-automation": {
+      "version": "1.0.0",
+      "installedAt": 1773445907324
+    },
+    "trading": {
+      "version": "1.0.1",
+      "installedAt": 1773446721158
+    },
+    "agent-team-orchestration": {
+      "version": "1.0.0",
+      "installedAt": 1773446893573
+    },
+    "business-ideas": {
+      "version": "1.0.0",
+      "installedAt": 1773447209546
+    },
+    "youtube-watcher": {
+      "version": "1.0.0",
+      "installedAt": 1773447651015
+    },
+    "startup": {
+      "version": "1.0.0",
+      "installedAt": 1773447916245
+    },
+    "tiktok-growth": {
+      "version": "1.0.0",
+      "installedAt": 1773448832575
+    },
+    "bluesky": {
+      "version": "1.6.0",
+      "installedAt": 1773448846937
+    },
+    "cli-developer": {
+      "version": "0.1.0",
+      "installedAt": 1773449001598
+    },
+    "youtube-transcript": {
+      "version": "1.0.1",
+      "installedAt": 1773449125232
+    },
+    "afrexai-business-automation": {
+      "version": "1.0.0",
+      "installedAt": 1773449133238
+    },
+    "telegram": {
+      "version": "1.0.1",
+      "installedAt": 1773449133872
+    },
+    "discord": {
+      "version": "1.0.1",
+      "installedAt": 1773449141252
+    },
+    "whatsapp-business": {
+      "version": "1.0.3",
+      "installedAt": 1773449160650
+    },
+    "instagram-content-generation": {
+      "version": "1.0.0",
+      "installedAt": 1773449169828
+    },
+    "website": {
+      "version": "1.0.0",
+      "installedAt": 1773449252394
+    }
+  }
+}

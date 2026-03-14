@@ -1,0 +1,52 @@
+{
+  "type": "landing",
+  "framework": "nextjs",
+  "name": "MyApp",
+  "description": "The best app ever",
+  "author": "John Doe",
+  "theme": "dark",
+  "colors": {
+    "primary": "#007AFF",
+    "secondary": "#5856D6",
+    "background": "#FFFFFF",
+    "text": "#1D1D1F"
+  },
+  "features": [
+    "Feature 1",
+    "Feature 2",
+    "Feature 3"
+  ],
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "features": ["5GB Storage", "Basic Support", "1 Team Member"]
+    },
+    {
+      "name": "Pro",
+      "price": 29,
+      "features": ["100GB Storage", "Priority Support", "10 Team Members"]
+    },
+    {
+      "name": "Enterprise",
+      "price": 99,
+      "features": ["Unlimited Storage", "24/7 Support", "Unlimited Team Members"]
+    }
+  ],
+  "seo": {
+    "title": "MyApp - The Best App",
+    "description": "The best app for modern teams",
+    "keywords": ["app", "saas", "software"],
+    "ogImage": "/og-image.png"
+  },
+  "analytics": {
+    "provider": "google",
+    "trackingId": "G-XXXXXXXXXX"
+  },
+  "social": {
+    "twitter": "https://twitter.com/myapp",
+    "github": "https://github.com/myapp",
+    "linkedin": "https://linkedin.com/company/myapp"
+  },
+  "output_dir": "output"
+}

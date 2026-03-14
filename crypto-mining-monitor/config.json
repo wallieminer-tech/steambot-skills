@@ -1,0 +1,18 @@
+{
+  "alerts": {
+    "telegram": false,
+    "telegram_chat": "YOUR_CHAT_ID",
+    "discord": false,
+    "discord_webhook": "",
+    "offline_threshold": 5,
+    "check_interval": 300
+  },
+  "earnings": {
+    "bitcoin_miners": {"daily": 0.02, "monthly": 0.60, "unit": "USD"},
+    "kaspa_miners": {"daily": 10, "monthly": 300, "unit": "USD"},
+    "depin_nodes": {"daily": 2, "monthly": 60, "unit": "USD"}
+  },
+  "retention_days": 30,
+  "log_file": "logs/status.log",
+  "_instructions": "Replace YOUR_CHAT_ID with your Telegram chat ID if you want alerts"
+}

@@ -1,0 +1,44 @@
+{
+  "devices": [
+    {
+      "name": "NerdMiner-1",
+      "ip": "192.168.1.100",
+      "type": "nerdminer",
+      "category": "bitcoin"
+    },
+    {
+      "name": "NerdMiner-2",
+      "ip": "192.168.1.101",
+      "type": "nerdminer",
+      "category": "bitcoin"
+    },
+    {
+      "name": "IceRiver-KS0-1",
+      "ip": "192.168.1.102",
+      "type": "asic",
+      "category": "kaspa",
+      "hashrate": "10TH/s"
+    },
+    {
+      "name": "GEODnet-Node",
+      "ip": "192.168.1.103",
+      "type": "depin",
+      "category": "geodnet"
+    },
+    {
+      "name": "WingBits-Tracker",
+      "ip": "192.168.1.104",
+      "type": "depin",
+      "category": "wingbits"
+    }
+  ],
+  "categories": {
+    "bitcoin": {"coin": "BTC", "icon": "₿"},
+    "kaspa": {"coin": "KAS", "icon": "⚡"},
+    "geodnet": {"coin": "GEOD", "icon": "🌍"},
+    "wingbits": {"coin": "WINGS", "icon": "✈️"},
+    "myst": {"coin": "MYST", "icon": "🔐"},
+    "dpr": {"coin": "DPR", "icon": "🌐"}
+  },
+  "_instructions": "Copy this file to devices.json and replace with your actual device IPs"
+}

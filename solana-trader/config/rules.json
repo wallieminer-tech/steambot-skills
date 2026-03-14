@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "name": "DCA SOL Daily",
+      "type": "dca",
+      "token": "SOL",
+      "amount": 0.01,
+      "interval": "24h",
+      "enabled": false,
+      "description": "Buy 0.01 SOL worth of tokens daily"
+    },
+    {
+      "name": "Stop-Loss 10%",
+      "type": "stop-loss",
+      "token": "SOL",
+      "percentage": 10,
+      "enabled": false,
+      "description": "Sell if price drops 10% from buy price"
+    },
+    {
+      "name": "Take-Profit 20%",
+      "type": "take-profit",
+      "token": "SOL",
+      "percentage": 20,
+      "enabled": false,
+      "description": "Sell 50% if price gains 20%"
+    }
+  ],
+  "riskManagement": {
+    "maxPositionSize": 0.1,
+    "maxDailyLoss": 0.05,
+    "maxConsecutiveLosses": 3,
+    "maxTradesPerDay": 10
+  },
+  "alerts": {
+    "telegram": "YOUR_CHAT_ID",
+    "onTrade": true,
+    "onStopLoss": true,
+    "onTakeProfit": true,
+    "onError": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "chains": ["solana", "ethereum", "bsc", "polygon"],
+  "tokens": ["SOL", "ETH", "USDC", "USDT"],
+  "min_apy": 5,
+  "min_tvl": 1000000,
+  "alert_threshold": {
+    "apy_change": 2,
+    "tvl_change": 20
+  },
+  "check_interval": 3600,
+  "telegram_chat": "YOUR_CHAT_ID",
+  "protocols": {
+    "solana": ["marinade", "raydium", "orca", "jupiter", "drift"],
+    "ethereum": ["lido", "aave", "uniswap", "curve", "convex"]
+  }
+}

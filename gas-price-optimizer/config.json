@@ -1,0 +1,36 @@
+{
+  "chains": {
+    "ethereum": {
+      "name": "Ethereum",
+      "rpc": "https://eth.llamarpc.com",
+      "alert_below": 20,
+      "alert_above": 100,
+      "priority": "medium"
+    },
+    "polygon": {
+      "name": "Polygon",
+      "rpc": "https://polygon.llamarpc.com",
+      "alert_below": 30,
+      "priority": "low"
+    },
+    "bsc": {
+      "name": "BNB Smart Chain",
+      "rpc": "https://bsc.llamarpc.com",
+      "alert_below": 5,
+      "priority": "low"
+    },
+    "solana": {
+      "name": "Solana",
+      "rpc": "https://api.mainnet-beta.solana.com",
+      "alert_congestion": true,
+      "priority_fee": 0.00001
+    }
+  },
+  "check_interval": 60,
+  "telegram_chat": "YOUR_CHAT_ID",
+  "history_hours": 24,
+  "patterns": {
+    "peak_hours": [12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "low_hours": [2, 3, 4, 5]
+  }
+}

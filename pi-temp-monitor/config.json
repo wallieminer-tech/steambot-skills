@@ -1,0 +1,28 @@
+{
+  "hosts": [
+    {
+      "name": "raspberry-pi",
+      "ip": "100.x.x.x",
+      "user": "your-username",
+      "thresholds": {
+        "cpu": 70,
+        "gpu": 80,
+        "board": 60
+      }
+    },
+    {
+      "name": "remote-server",
+      "ip": "100.x.x.x",
+      "user": "your-username",
+      "thresholds": {
+        "cpu": 60,
+        "gpu": 65,
+        "board": 55
+      }
+    }
+  ],
+  "check_interval": 300,
+  "alert_channel": "telegram",
+  "alert_to": "your-telegram-chat-id",
+  "_instructions": "Replace IP addresses and usernames with your own devices. Use Tailscale IPs for remote access."
+}

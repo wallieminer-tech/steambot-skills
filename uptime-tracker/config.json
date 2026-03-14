@@ -1,0 +1,42 @@
+{
+  "services": [
+    {
+      "name": "Main Website",
+      "url": "https://example.com",
+      "type": "https",
+      "interval": 60,
+      "timeout": 10,
+      "alert_on_down": true,
+      "alert_on_slow": true,
+      "slow_threshold": 500
+    },
+    {
+      "name": "API",
+      "url": "https://api.example.com/health",
+      "type": "https",
+      "interval": 30,
+      "timeout": 5,
+      "expected_status": 200
+    },
+    {
+      "name": "Database",
+      "host": "db.example.com",
+      "port": 3306,
+      "type": "tcp",
+      "interval": 60,
+      "timeout": 5
+    },
+    {
+      "name": "Redis",
+      "host": "cache.example.com",
+      "port": 6379,
+      "type": "tcp",
+      "interval": 60,
+      "timeout": 5
+    }
+  ],
+  "telegram_chat": "YOUR_CHAT_ID",
+  "email": "admin@example.com",
+  "webhook": "",
+  "sla_target": 99.9
+}

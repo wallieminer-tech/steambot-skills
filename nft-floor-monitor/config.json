@@ -1,0 +1,26 @@
+{
+  "collections": [
+    {
+      "name": "degenerate_ape_academy",
+      "chain": "solana",
+      "alert_floor_below": 10,
+      "alert_floor_above": 20
+    },
+    {
+      "name": "okay_bears",
+      "chain": "solana",
+      "alert_floor_below": 8,
+      "alert_floor_above": 15
+    },
+    {
+      "name": "y00ts",
+      "chain": "solana",
+      "alert_floor_below": 4,
+      "alert_floor_above": 8
+    }
+  ],
+  "telegram_chat": "YOUR_CHAT_ID",
+  "check_interval": 300,
+  "tracked_wallets": [],
+  "marketplaces": ["magic_eden", "tensor", "opensea"]
+}

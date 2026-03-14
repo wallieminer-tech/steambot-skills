@@ -1,0 +1,38 @@
+{
+  "servers": [
+    {
+      "name": "Server1",
+      "host": "192.168.1.100",
+      "port": 22,
+      "type": "server"
+    },
+    {
+      "name": "Server2",
+      "host": "192.168.1.101",
+      "port": 22,
+      "type": "mining"
+    },
+    {
+      "name": "Server3",
+      "host": "192.168.1.102",
+      "port": 22,
+      "type": "backup"
+    }
+  ],
+  "refresh": 60,
+  "alerts": {
+    "cpu": 90,
+    "memory": 90,
+    "disk": 85,
+    "offline": true,
+    "telegram_chat": "YOUR_CHAT_ID"
+  },
+  "thresholds": {
+    "cpu_warning": 80,
+    "cpu_critical": 90,
+    "memory_warning": 85,
+    "memory_critical": 95,
+    "disk_warning": 80,
+    "disk_critical": 90
+  }
+}

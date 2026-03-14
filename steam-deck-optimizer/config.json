@@ -1,0 +1,76 @@
+{
+  "mode": "balanced",
+  "tdp": 15,
+  "gpu_clock": "auto",
+  "vram": "auto",
+  "fan_curve": "balanced",
+  "smt": true,
+  "proton_tweaks": true,
+  "overlay": false,
+  "profiles": {
+    "performance": {
+      "tdp": 15,
+      "gpu": 1600,
+      "vram": 4,
+      "fan": "aggressive",
+      "smt": false,
+      "description": "Maximum FPS, minimum battery"
+    },
+    "battery": {
+      "tdp": 8,
+      "gpu": 1200,
+      "vram": 2,
+      "fan": "conservative",
+      "smt": true,
+      "description": "Maximum battery, good performance"
+    },
+    "balanced": {
+      "tdp": 12,
+      "gpu": 1400,
+      "vram": 3,
+      "fan": "balanced",
+      "smt": true,
+      "description": "Best of both worlds"
+    }
+  },
+  "fan_curves": {
+    "aggressive": {
+      "50": 3000,
+      "60": 4000,
+      "70": 5000,
+      "80": 6000
+    },
+    "conservative": {
+      "50": 2000,
+      "60": 3000,
+      "70": 4000,
+      "80": 5000
+    },
+    "balanced": {
+      "50": 2500,
+      "60": 3500,
+      "70": 4500,
+      "80": 5500
+    }
+  },
+  "game_profiles": {
+    "Elden Ring": {
+      "tdp": 13,
+      "gpu": 1500,
+      "smt": false,
+      "proton": "experimental"
+    },
+    "Cyberpunk 2077": {
+      "tdp": 15,
+      "gpu": 1600,
+      "smt": true,
+      "proton": "experimental"
+    },
+    "Hades": {
+      "tdp": 8,
+      "gpu": 1200,
+      "smt": true,
+      "proton": "native"
+    }
+  }
+}

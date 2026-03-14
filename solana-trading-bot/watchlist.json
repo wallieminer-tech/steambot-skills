@@ -1,0 +1,20 @@
+{
+  "tokens": {
+    "EXAMPLE": {
+      "contract": "EXAMPLE_CONTRACT_ADDRESS",
+      "name": "EXAMPLE_TOKEN",
+      "ath": 0.0001,
+      "buy_zone": 0.000025,
+      "sell_target": 0.00005
+    }
+  },
+  "strategy": {
+    "buy_at_drop_75": true,
+    "sell_at_gain_75": true,
+    "max_positions": 3,
+    "position_size_sol": 0.01,
+    "cooldown_hours": 24
+  },
+  "rpc_url": "https://api.mainnet-beta.solana.com",
+  "_instructions": "Replace EXAMPLE with your own tokens. Get contract addresses from DexScreener or Birdeye."
+}

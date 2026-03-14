@@ -1,0 +1,23 @@
+{
+  "domains": [
+    {
+      "domain": "example.com",
+      "alert_days": [30, 14, 7, 1],
+      "issuer": "Let's Encrypt"
+    },
+    {
+      "domain": "api.example.com",
+      "alert_days": [30, 14, 7],
+      "issuer": "Any"
+    },
+    {
+      "domain": "dashboard.example.com",
+      "alert_days": [14, 7, 1],
+      "issuer": "Any"
+    }
+  ],
+  "check_interval": 86400,
+  "telegram_chat": "YOUR_CHAT_ID",
+  "email": "admin@example.com",
+  "webhook": ""
+}

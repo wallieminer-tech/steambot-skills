@@ -1,0 +1,19 @@
+{
+  "blocklists": [
+    "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+    "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads",
+    "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware",
+    "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking",
+    "https://blocklistproject.github.io/Lists/ads.txt",
+    "https://blocklistproject.github.io/Lists/malware.txt",
+    "https://blocklistproject.github.io/Lists/tracking.txt"
+  ],
+  "password": "auto",
+  "tailscale": true,
+  "dns_over_https": true,
+  "whitelist": [
+    "public-pool.io",
+    "nerdminers.org",
+    "ckpool.org"
+  ]
+}

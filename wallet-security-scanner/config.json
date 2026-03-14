@@ -1,0 +1,22 @@
+{
+  "wallet": "YOUR_WALLET_ADDRESS",
+  "telegram_chat": "YOUR_CHAT_ID",
+  "alert_threshold": 70,
+  "auto_revoke": false,
+  "check_interval": 3600,
+  "risk_factors": {
+    "honeypot": 50,
+    "mintable": 30,
+    "low_liquidity": 20,
+    "unknown_program": 10
+  },
+  "programs": {
+    "safe": [
+      "JUP6LkbZbjH1LqJ4jg7BAU5p6Vv7wN8sT2Q7sX1vC1Z",
+      "675kPX9MHTjS2zt1qfr1NYHu1L1M8Jj1Aj8pLJ9sXfVr"
+    ],
+    "risky": [
+      "Unknown program IDs will be flagged"
+    ]
+  }
+}
